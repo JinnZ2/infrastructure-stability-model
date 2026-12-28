@@ -130,6 +130,13 @@
     "primary_use": "Monitoring system design, dashboard construction, anomaly detection"
    }
   },
+  "status_pages": {
+    "open_pull_requests": {
+      "path": "pr-map/README.md",
+      "description": "What holds up each open pull request here, made by pr_map.py in JinnZ2/JinnZ2. Out of date as soon as anything merges; the page says how to rerun it.",
+      "primary_use": "Finding which review, repair, decision or missing piece is the bottleneck"
+    }
+  },
   "method": {
    "falsification_protocol": {
     "path": "METHOD.md",
